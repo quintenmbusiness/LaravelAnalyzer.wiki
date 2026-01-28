@@ -44,7 +44,7 @@ The module uses simple DTOs. The summary below lists the important fields that c
 
 ### TableDTO
 - `name` — table name
-- `model` — optional `ModelDTO` (if a model class was discovered)
+- `model` — optional `ModelDTO` (will be added in later for now always null)
 - `columns` — `Collection<ColumnDTO>`
 - `relations` — `Collection<ModelRelationDTO>` (direct relations)
 - `relationsThrough` — `Collection<RelationThroughDTO>` (through relationships)
